@@ -1,0 +1,12 @@
+# Ignorar todos los archivos de video y sus metadatos de Unity
+*.mp4
+*.mov
+*.avi
+*.mp4.meta
+*.mov.meta
+*.avi.meta
+
+# Pero mantener el README.txt y .gitkeep
+!README.txt
+!.gitkeep
+
