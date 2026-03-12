@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Finger
+  - HandLeft
+  - HandRight
+  - Head
+  - Chest
+  - MiddleInterface
+  - ColliderPlayer
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Fade
+  - OnlyFade
+  - Video360
+  - AlwaysVisibleUI
+  - AlwaysVisible
+  - Panels
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: AlwaysVisibleUI
+    uniqueID: 3230467609
+    locked: 0
+  - name: Panels
+    uniqueID: 3038096173
+    locked: 0

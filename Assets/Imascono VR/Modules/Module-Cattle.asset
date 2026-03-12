@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a78c3d3e62192ee489a0747aa92ba984, type: 3}
+  m_Name: Module-Cattle
+  m_EditorClassIdentifier: 
+  ModuleName: Poultry
+  moduleIndex: 2
+  moduleScenes:
+  - name: Tutorial
+    sceneImage: {fileID: 0}
+    sceneIndex: 9
+  - name: The Call
+    sceneImage: {fileID: 0}
+    sceneIndex: 10
+  - name: Arriving at the feedlot
+    sceneImage: {fileID: 0}
+    sceneIndex: 11
+  - name: In the office
+    sceneImage: {fileID: 0}
+    sceneIndex: 12
+  - name: Feedlot
+    sceneImage: {fileID: 0}
+    sceneIndex: 13
+  - name: Veterinary Research and Diagnostics
+    sceneImage: {fileID: 0}
+    sceneIndex: 14
+  - name: The End
+    sceneImage: {fileID: 0}
+    sceneIndex: 15
+  endScene:
+    name: The End
+    sceneImage: {fileID: 0}
+    sceneIndex: 15
+  titleTextModuleSelector: Understanding high-consequence disease prevention and
+    detection in cattle production
+  subtitleTextModuleSelector: VIRTUAL REALITY EXPERIENCE
+  usCodeModuleSelector: "\xA92024 Boehringer Ingelheim Animal Health USA Inc. Duluth,
+    GA. All rights reserved. US-BOV-0077-2024"
+  broughtToYouTextModuleSelector: Brought to you by Boehringer Ingelheim and USDA
+    Agricultural Research Service (ARS)
