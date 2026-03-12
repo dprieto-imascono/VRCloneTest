@@ -1,0 +1,124 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: NewHandPose
+  m_EditorClassIdentifier: Assembly-CSharp::HandPose
+  poseName: New Hand Pose
+  handName: HandRight_New
+  boneTransforms:
+  - boneName: Hand_R
+    localPosition: {x: 0, y: 0, z: 0}
+    localRotation: {x: -0, y: -0, z: -0, w: 1}
+  - boneName: base_right
+    localPosition: {x: -0, y: 0, z: 0}
+    localRotation: {x: 0, y: -0, z: -0, w: 1}
+  - boneName: right_wrist
+    localPosition: {x: -0, y: 0, z: 0}
+    localRotation: {x: -6.123234e-17, y: 3.7493994e-33, z: -6.123234e-17, w: 1}
+  - boneName: right_index_metacarpal
+    localPosition: {x: -0.015954446, y: 0.0024204273, z: 0.025370058}
+    localRotation: {x: 0.060200516, y: -0.037566815, z: 0.0022672631, w: 0.9974766}
+  - boneName: right_index_proximal
+    localPosition: {x: -4.3243187e-16, y: 2.4202863e-16, z: 0.06336527}
+    localRotation: {x: -0.12088362, y: 0.0037730667, z: 1.2970108e-17, w: 0.9926595}
+  - boneName: right_index_intermediate
+    localPosition: {x: 3.6180247e-18, y: -2.3024568e-18, z: 0.032998398}
+    localRotation: {x: 0.089987025, y: 0.03642177, z: 0.0011548675, w: 0.9952761}
+  - boneName: right_index_distal
+    localPosition: {x: -1.7262192e-18, y: -1.440046e-18, z: 0.022194305}
+    localRotation: {x: -2.220446e-16, y: 3.7730236e-17, z: 2.2020146e-16, w: 1}
+  - boneName: FingerEnd
+    localPosition: {x: -0.0026, y: -0.0008, z: 0.0168}
+    localRotation: {x: -0.033510506, y: -0.074435554, z: 0.029746212, w: 0.9962186}
+  - boneName: right_index_tip
+    localPosition: {x: -0.00000015461971, y: 0.000000006229843, z: 0.025955798}
+    localRotation: {x: 0.00000020022084, y: -0.000001813633, z: 0.00000010628426, w: 1}
+  - boneName: right_little_metacarpal
+    localPosition: {x: 0.018393828, y: -0.0005547218, z: 0.014066557}
+    localRotation: {x: 0.07565278, y: 0.21064049, z: -0.016352616, w: 0.9744947}
+  - boneName: right_little_proximal
+    localPosition: {x: -2.1094237e-17, y: 1.7763568e-17, z: 0.060813025}
+    localRotation: {x: -0.07843423, y: 0.10342157, z: -0.007876594, w: 0.99150896}
+  - boneName: right_little_intermediate
+    localPosition: {x: 6.8806306e-18, y: 3.7500754e-18, z: 0.021111932}
+    localRotation: {x: 0.019699492, y: -0.028179076, z: 0.00047290025, w: 0.99940866}
+  - boneName: right_little_distal
+    localPosition: {x: -6.840841e-18, y: -1.3387618e-17, z: 0.018946633}
+    localRotation: {x: -0.000003126232, y: -0.000008353009, z: -2.6113472e-11, w: 1}
+  - boneName: right_little_tip
+    localPosition: {x: -2.8626027e-14, y: 1.0692055e-14, z: 0.020518651}
+    localRotation: {x: 0.0000019654324, y: 0.000004095651, z: 0.00000015745445, w: 1}
+  - boneName: right_middle_metacarpal
+    localPosition: {x: -0.005728581, y: 0.0018476249, z: 0.021960774}
+    localRotation: {x: 0.022641066, y: 0.062112458, z: -0.0014093769, w: 0.9978114}
+  - boneName: right_middle_proximal
+    localPosition: {x: 1.1546319e-16, y: 2.8754775e-16, z: 0.0733407}
+    localRotation: {x: -0.05198791, y: 0.026588956, z: 0.00017698138, w: 0.9982937}
+  - boneName: right_middle_intermediate
+    localPosition: {x: 1.0400156e-17, y: 1.4314327e-17, z: 0.031735115}
+    localRotation: {x: 0.056222953, y: -0.0034905875, z: -0.0000084923, w: 0.9984122}
+  - boneName: right_middle_distal
+    localPosition: {x: -2.6834639e-18, y: -4.5405412e-18, z: 0.023275873}
+    localRotation: {x: -3.469447e-18, y: 0, z: -0, w: 1}
+  - boneName: right_middle_tip
+    localPosition: {x: 0.000000043352184, y: -0.000000043834323, z: 0.026487049}
+    localRotation: {x: -6.9393174e-18, y: -6.380033e-34, z: 9.194035e-17, w: 1}
+  - boneName: FingerEnd
+    localPosition: {x: 0.0003, y: -0.0005, z: 0.0169}
+    localRotation: {x: -0.079097204, y: -0.019624779, z: 0.041734975, w: 0.9957996}
+  - boneName: right_palm
+    localPosition: {x: -0, y: 0, z: 0.049999997}
+    localRotation: {x: -6.123234e-17, y: 3.7493994e-33, z: -6.123234e-17, w: 1}
+  - boneName: FingerEnd
+    localPosition: {x: -0, y: -0.0181, z: 0.0116}
+    localRotation: {x: -0.5723109, y: 0.121238776, z: 0.13190027, w: 0.80022734}
+  - boneName: AtachablePoint
+    localPosition: {x: -0.0012, y: -0.0348, z: 0.0186}
+    localRotation: {x: 1.2246469e-16, y: -7.498799e-33, z: 1.2246469e-16, w: 1}
+  - boneName: RayPos
+    localPosition: {x: -0.041, y: -0.0298, z: 0.0662}
+    localRotation: {x: 0.37416396, y: -0.22188173, z: 0.7228865, w: 0.53684723}
+  - boneName: right_ring_metacarpal
+    localPosition: {x: 0.008887475, y: 0.00048733604, z: 0.018486554}
+    localRotation: {x: 0.03345048, y: 0.13655458, z: -0.0046136915, w: 0.9900569}
+  - boneName: right_ring_proximal
+    localPosition: {x: -2.7026992e-17, y: -1.1990408e-16, z: 0.06585233}
+    localRotation: {x: -0.06949874, y: -0.04796362, z: -0.00010014436, w: 0.9964284}
+  - boneName: right_ring_intermediate
+    localPosition: {x: 4.372367e-18, y: 2.1194797e-18, z: 0.028843932}
+    localRotation: {x: 0.069724664, y: 0.06778856, z: 0.0001207018, w: 0.99526036}
+  - boneName: right_ring_distal
+    localPosition: {x: 5.4259233e-19, y: -5.2290433e-18, z: 0.024785377}
+    localRotation: {x: -0.0000015476097, y: -0.000005201881, z: -8.050481e-12, w: 1}
+  - boneName: right_ring_tip
+    localPosition: {x: -3.0261804e-13, y: 9.0030664e-14, z: 0.0260372}
+    localRotation: {x: 0.00000086290214, y: 0.0000023099826, z: 0.00000019742835, w: 1}
+  - boneName: right_thumb_metacarpal
+    localPosition: {x: -0.0258128, y: -0.015522299, z: 0.024089701}
+    localRotation: {x: -0.21970798, y: -0.3645407, z: 0.43763804, w: 0.79203}
+  - boneName: right_thumb_proximal
+    localPosition: {x: -0.00000020857293, y: -0.00000030439818, z: 0.030788435}
+    localRotation: {x: 0.18571982, y: -0.02528422, z: 0.016469391, w: 0.98213935}
+  - boneName: right_thumb_distal
+    localPosition: {x: 0.000000071424246, y: -0.000000059050844, z: 0.027094215}
+    localRotation: {x: 8.326673e-17, y: 5.551115e-17, z: 2.7755576e-17, w: 1}
+  - boneName: right_thumb_tip
+    localPosition: {x: -0.000000007992582, y: 0.0000000697661, z: 0.030285329}
+    localRotation: {x: -2.7755556e-17, y: 5.551115e-17, z: 2.7755576e-17, w: 1}
+  - boneName: FingerEnd
+    localPosition: {x: 0.0028, y: 0.0024, z: 0.0231}
+    localRotation: {x: 0.30977905, y: -0.4630778, z: -0.44988388, w: 0.69799745}
+  thumbLocked: 0
+  indexLocked: 0
+  middleLocked: 0
+  ringLocked: 0
+  pinkyLocked: 0
